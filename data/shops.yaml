@@ -9,6 +9,18 @@
 #   draft    … true の店はサイトに出ません
 # 自動抽出のため、店名・ジャンル・閉店情報に誤りがあれば直接直してください。
 
+- id: 5717c290
+  name: ラーメンショップ◯化（マルカ） 青森浜館店
+  pref: 青森県
+  city: 青森市
+  genre: ラーメン
+  address: 青森県青森市浜館間瀬２３−１６
+  lat: 40.80819
+  lng: 140.79208
+  visits:
+    - videoId: gemPp6dDoCU
+      menu: [{name: ネギラーメン（並盛り160g）, price: 850}]
+      note: 浅草開化楼の特製麺と背脂の甘みがとろける、進化系ラーショの優しい一杯
 - id: a17a3224
   name: ボンボンカフェ（Bonbon Cafe）
   pref: 青森県
