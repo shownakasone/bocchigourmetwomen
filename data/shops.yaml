@@ -9,6 +9,30 @@
 #   draft    … true の店はサイトに出ません
 # 自動抽出のため、店名・ジャンル・閉店情報に誤りがあれば直接直してください。
 
+- id: ceb00ff1
+  name: 蔵カフェ 福来（ふくろう）
+  pref: 青森県
+  city: 黒石市
+  genre: カフェ・喫茶
+  address: 青森県黒石市前町1-5（建物内右手）
+  lat: 40.64377
+  lng: 140.59612
+  visits:
+    - videoId: TdeyhUCvUgk
+      menu: [{name: ケーキセット（ベイクドNYチーズケーキ＋キャラメロコーヒー）, price: 800}]
+      note: 築約100年の蔵を改装した木の温もりあふれる癒やし空間
+- id: aec9c6a5
+  name: Cafe-Restaurant Nook（ヌック）
+  pref: 青森県
+  city: 黒石市
+  genre: 洋食
+  address: 青森県黒石市前町1-5（建物内左手）
+  lat: 40.64373
+  lng: 140.59599
+  visits:
+    - videoId: TdeyhUCvUgk
+      menu: [{name: 週替わりランチ（鶏タレカツ丼）}]
+      note: 2026年11月16日オープンの新店。週替わりランチのサクサク鶏タレカツ丼が楽しめる
 - id: 5717c290
   name: ラーメンショップ◯化（マルカ） 青森浜館店
   pref: 青森県
