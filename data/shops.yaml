@@ -9,6 +9,18 @@
 #   draft    … true の店はサイトに出ません
 # 自動抽出のため、店名・ジャンル・閉店情報に誤りがあれば直接直してください。
 
+- id: 83ae6ead
+  name: 札幌ラーメン 蔵（くら）
+  pref: 青森県
+  city: 青森市
+  genre: ラーメン
+  address: 青森県青森市羽白池上197-1
+  lat: 40.8592
+  lng: 140.68093
+  visits:
+    - videoId: 6KKgV9mNixk
+      menu: [{name: みそラーメン}]
+      note: 白ごまたっぷり、生姜が効いたあっさりスッキリ味噌ラーメンが地元で愛される老舗
 - id: ceb00ff1
   name: 蔵カフェ 福来（ふくろう）
   pref: 青森県
