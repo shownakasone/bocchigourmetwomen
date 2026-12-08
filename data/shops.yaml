@@ -9,6 +9,18 @@
 #   draft    … true の店はサイトに出ません
 # 自動抽出のため、店名・ジャンル・閉店情報に誤りがあれば直接直してください。
 
+- id: 4cdeccf7
+  name: 魚鱗（ぎょりん）
+  pref: 青森県
+  city: 深浦町
+  genre: 海鮮
+  address: 青森県西津軽郡深浦町深浦岡崎148-6
+  lat: 40.64117
+  lng: 139.91445
+  visits:
+    - videoId: 2NWebC-rMyM
+      menu: [{name: 刺し身盛り合わせ定食, price: 2000}]
+      note: 深浦港の海の幸を中心に、刺身や小鉢、甘い茶碗蒸し、しじみ汁が並ぶ冬のごちそう定食
 - id: 83ae6ead
   name: 札幌ラーメン 蔵（くら）
   pref: 青森県
